@@ -1,0 +1,2 @@
+### Need Statement:
+**"Cutting the cellophane tape or band aid tape is the most cumbersome activity if needed to be done for many times. The gift wrapping or band aid wrapping becomes considerably easier if wee have an automatic tape dispensing machine". **

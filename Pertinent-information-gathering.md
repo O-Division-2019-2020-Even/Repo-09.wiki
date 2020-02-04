@@ -10,7 +10,7 @@ This tape dispenser is an example of pulley.It helps the user get the tape out a
 
 # Gathering information
 (https://en.wikipedia.org/wiki/Tape_dispenser)
-(https://www.youtube.com/watch?v=lzn7xAldr4)
+(https://www.youtube.com/watch?v=lz-n7xAldr4)
 (https://www.instructables.com/howto/automatic+tape+dispenser/)
 (https://www.youtube.com/watch?v=e6HUzdZ-xEQ&t=36s)
 

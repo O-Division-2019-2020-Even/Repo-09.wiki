@@ -15,4 +15,5 @@
 
 # Establishing Means-Morphological Chart
 
-![](https://github.com/O-Division-2019-2020-Even/Repo-09/blob/master/morphological%20chart1.JPG)     
+![](https://github.com/O-Division-2019-2020-Even/Repo-09/blob/master/chart1.JPG)   
+ 

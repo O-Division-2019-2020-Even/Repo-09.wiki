@@ -9,6 +9,6 @@
 |User Friendly|5|+|Datum|+|+|
 |Cutting|8|+|Datum|+|-|
 |Cost|4|-|Datum|+|+|
-|+Score||+19|0|34|21|
-|-Score||-19|0|0|13|
+|+Score||19|0|34|21|
+|-Score||19|0|0|13|
 |Total||0|0|34|8|
